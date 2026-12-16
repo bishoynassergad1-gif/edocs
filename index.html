@@ -3,14 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>بوابة المستندات والمدفوعات الحكومية | E-Docs</title>
+<title>El-Nelien E-Archive Gov. Payment | مدفوعات الجهات الحكومية والصناديق</title>
+<meta name="description" content="El-Nelien E-Archive Gov. Payment - مدفوعات الجهات الحكومية والصناديق">
+<meta property="og:title" content="El-Nelien E-Archive Gov. Payment">
+<meta property="og:description" content="مدفوعات الجهات الحكومية والصناديق">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bishoynassergad1-gif.github.io/edocs/">
 <style>
   body { margin: 0; height: 100vh; display: flex; align-items: center; justify-content: center;
          background: #f8fafc; color: #64748b; font-family: sans-serif; font-size: 0.95rem; text-align: center; padding: 20px; box-sizing: border-box; }
 </style>
 </head>
 <body>
-<div id="boot">⏳ جاري تحميل البوابة...</div>
+<div id="boot">⏳ جاري التحميل...</div>
 <script>
 // رابط الـ API بتاع Apps Script (نفس رابط الويب أب)
 const API_URL = 'https://script.google.com/macros/s/AKfycbxP40XXlqxepqah0y25Lmu_XGgdLJUH6mHWhRG28A-MA70rGkvDylgHIzMsZ-ZbZqXi/exec';
@@ -81,7 +86,7 @@ installShim(API_URL);
     document.write(html.replace(/<head>/i, '<head>' + shim));
     document.close();
   } catch (err) {
-    boot.innerText = 'تعذر تحميل البوابة: ' + err.message;
+    boot.innerText = 'تعذر التحميل: ' + err.message;
   }
 })();
 </script>
